@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hivemq-extension>
+    <id>auth-extension</id>
+    <name>Local Auth Extension</name>
+    <version>1.0-SNAPSHOT</version>
+    <priority>100</priority>
+    <start-priority>1000</start-priority>
+    <start-mandatory>true</start-mandatory>
+    <start-class>com.auth.extension.AuthMain</start-class>
+</hivemq-extension>
